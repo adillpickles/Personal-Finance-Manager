@@ -1,0 +1,7 @@
+Date,Category,Amount
+01/15/2024,Compensation,5500.00
+13/45/2024,Food,-89.45
+01/17/2024,InvalidCategory,-120.33
+01/18/2024,Transportation,invalid_amount
+01/20/2024,Home,-1500.00
+01/22/2024,Entertainment,-25.50
